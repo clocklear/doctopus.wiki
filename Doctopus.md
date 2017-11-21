@@ -23,4 +23,4 @@ Doctopus (in theory) should provide:
 * Duplicate document recognition
 * Ability to share documents (And maybe an option to make them self destruct?)
 * Ability to encrypt documents using PGP (Could apply to the feature above)
-* Use [syncthing](https://syncthing.net/) for decentralized file storage.
+* Use [syncthing](https://syncthing.net/) for decentralized file storage. ([Lightweight node wrapper for syncthing](https://www.npmjs.com/package/node-syncthing))
