@@ -10,6 +10,7 @@ Doctopus (in theory) should provide:
 ### Initial feature ideas
 * Importing of existing PDFs
 * Direct scanning in-browser TWAIN scanning (via [scanner-js](https://www.npmjs.com/package/scanner-js)?)
+* Text recognition for searching and easy access to data (via [ocr](https://www.npmjs.com/package/ocr)?)
 * In-app viewer
 * Arbitrary metadata attachment (sender, receive date, etc)
 * Arbitrary tagging
