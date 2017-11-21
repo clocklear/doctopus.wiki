@@ -16,3 +16,9 @@ Doctopus (in theory) should provide:
 * Text recognition for searching, easy access to data, and auto tagging? (via [ocr](https://www.npmjs.com/package/ocr)?)
 * Arbitrary organization (custom folders, nested folders, etc)
 * Searching by any of the above
+
+### Possible future feature ideas
+* Neural network for image categorizing (via [darknet](https://pjreddie.com/darknet/)?)
+* Duplicate document recognition
+* Ability to share documents (And maybe have them self destruct?)
+* Ability to encrypt documents using PGP (Could apply to the feature above)
