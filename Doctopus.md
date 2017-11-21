@@ -16,7 +16,7 @@ Doctopus (in theory) should provide:
 * Text recognition for searching, easy access to data, and auto tagging? (via [ocr](https://www.npmjs.com/package/ocr)?)
 * Arbitrary organization (custom folders, nested folders, etc)
 * Searching by any of the above
-* User authentication and simple permissions (Use [blowfish encryption](https://www.npmjs.com/package/bcrypt) for passwords)
+* User authentication and simple permissions (Use [blowfish encryption](https://www.npmjs.com/package/bcrypt) for password hashing)
 
 ### Future feature ideas
 * Neural network for image categorizing (via [darknet](https://pjreddie.com/darknet/)?)
