@@ -21,4 +21,4 @@ Doctopus (in theory) should provide:
 * Neural network for image categorizing (via [darknet](https://pjreddie.com/darknet/)?)
 * Duplicate document recognition
 * Ability to share documents (And maybe an option to make them self destruct?)
-* Ability to encrypt documents using PGP (Could apply to the feature above)
+* Ability to encrypt documents using GPG (Could apply to the feature above)
